@@ -1,0 +1,15 @@
+{
+  "name": "parquet-consolidator",
+  "version": "2.1.4",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "inspect-schema": "node inspect-schema.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "duckdb": "^1.1.0",
+    "glob": "^10.5.0"
+  }
+}
